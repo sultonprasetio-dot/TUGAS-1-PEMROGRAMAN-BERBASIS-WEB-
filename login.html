@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Pemesanan Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Login Sistem Pemesanan Bahan Ajar</h1>
+        <p>Universitas Terbuka</p>
+      </header>
+      <main>
+        <form id="loginForm">
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required />
+
+          <button type="submit">Login</button>
+        </form>
+        <div class="links">
+          <button id="forgotPasswordBtn">Lupa Password</button>
+          <button id="registerBtn">Daftar</button>
+        </div>
+      </main>
+    </div>
+
+    <!-- Modal for Forgot Password -->
+    <div id="forgotPasswordModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Lupa Password</h2>
+        <p>Masukkan email Anda untuk reset password.</p>
+        <input type="email" id="forgotEmail" placeholder="Email" />
+        <button id="resetBtn">Reset Password</button>
+      </div>
+    </div>
+
+    <!-- Modal for Register -->
+    <div id="registerModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Daftar Akun Baru</h2>
+        <form id="registerForm">
+          <label for="regNama">Nama:</label>
+          <input type="text" id="regNama" name="nama" required />
+
+          <label for="regEmail">Email:</label>
+          <input type="email" id="regEmail" name="email" required />
+
+          <label for="regPassword">Password:</label>
+          <input type="password" id="regPassword" name="password" required />
+
+          <label for="regRole">Role:</label>
+          <select id="regRole" name="role" required>
+            <option value="UPBJJ-UT">UPBJJ-UT</option>
+            <option value="Puslaba">Puslaba</option>
+            <option value="Fakultas">Fakultas</option>
+            <option value="Administrator">Administrator</option>
+          </select>
+
+          <label for="regLokasi">Lokasi:</label>
+          <input type="text" id="regLokasi" name="lokasi" required />
+
+          <button type="submit">Daftar</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Pemesanan Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1 id="greeting">Selamat Datang</h1>
+        <p>Sistem Pemesanan Bahan Ajar Universitas Terbuka</p>
+      </header>
+      <nav>
+        <ul>
+          <li><a href="stok.html">Informasi Bahan Ajar</a></li>
+          <li><a href="tracking.html">Tracking Pengiriman</a></li>
+          <li><a href="#" id="laporanBtn">Laporan</a></li>
+          <li><a href="#" id="historiBtn">Histori Transaksi</a></li>
+        </ul>
+      </nav>
+      <main>
+        <p>Silakan pilih menu di atas untuk melanjutkan.</p>
+      </main>
+    </div>
+
+    <!-- Modal for Laporan -->
+    <div id="laporanModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Laporan</h2>
+        <ul>
+          <li><a href="#">Monitoring Progress DO Bahan Ajar</a></li>
+          <li><a href="#">Rekap Bahan Ajar</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Modal for Histori -->
+    <div id="historiModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Histori Transaksi Bahan Ajar</h2>
+        <p>Histori transaksi akan ditampilkan di sini.</p>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

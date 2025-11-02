@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tracking Pengiriman - Pemesanan Bahan Ajar UT</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Tracking Pengiriman</h1>
+        <p>Sistem Pemesanan Bahan Ajar Universitas Terbuka</p>
+      </header>
+      <nav>
+        <a href="dashboard.html">Kembali ke Dashboard</a>
+      </nav>
+      <main>
+        <form id="trackingForm">
+          <label for="nomorDO">Nomor Delivery Order:</label>
+          <input type="text" id="nomorDO" name="nomorDO" required />
+          <button type="submit">Cari</button>
+        </form>
+        <div id="trackingResult" style="display: none">
+          <h2>Detail Pengiriman</h2>
+          <p><strong>Nama Mahasiswa:</strong> <span id="nama"></span></p>
+          <p><strong>Status Pengiriman:</strong> <span id="status"></span></p>
+          <p><strong>Ekspedisi:</strong> <span id="ekspedisi"></span></p>
+          <p><strong>Tanggal Kirim:</strong> <span id="tanggalKirim"></span></p>
+          <p><strong>Jenis Paket:</strong> <span id="paket"></span></p>
+          <p><strong>Total Pembayaran:</strong> <span id="total"></span></p>
+          <h3>Perjalanan</h3>
+          <ul id="perjalanan"></ul>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
